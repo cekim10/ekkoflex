@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.DS_Store
+simulator/data/
+prototype/build/
+prototype/out/

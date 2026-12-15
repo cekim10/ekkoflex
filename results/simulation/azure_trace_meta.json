@@ -1,0 +1,47 @@
+{
+  "source": "Azure Functions 2019, day 1 (2019-07-15)",
+  "window_start_minute": 817,
+  "window_minutes": 60,
+  "slot_s": 0.05,
+  "top_funcs": 512,
+  "top_funcs_share": 0.9286035075401574,
+  "trace_inv_per_min_mean": 712898.4666666667,
+  "trace_inv_per_min_cv_window": 0.050986051529283365,
+  "duration_weighted_median_ms": 179.0,
+  "functions_with_duration": 492,
+  "svc_scale_p10_p50_p90": [
+    0.04115586442638297,
+    0.24716510758861282,
+    3.2989069429594577
+  ],
+  "traces": {
+    "5000": {
+      "path": "data/azure2019/trace_5000.csv",
+      "requests": 14899,
+      "duration_s": 3.0,
+      "distinct_funcs": 498,
+      "top10_func_share": 0.4519095241291362
+    },
+    "10000": {
+      "path": "data/azure2019/trace_10000.csv",
+      "requests": 30180,
+      "duration_s": 3.0,
+      "distinct_funcs": 511,
+      "top10_func_share": 0.45215374420145793
+    },
+    "15000": {
+      "path": "data/azure2019/trace_15000.csv",
+      "requests": 45182,
+      "duration_s": 3.0,
+      "distinct_funcs": 512,
+      "top10_func_share": 0.45546899207649066
+    },
+    "20000": {
+      "path": "data/azure2019/trace_20000.csv",
+      "requests": 59860,
+      "duration_s": 3.0,
+      "distinct_funcs": 512,
+      "top10_func_share": 0.45212161710658205
+    }
+  }
+}

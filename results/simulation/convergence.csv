@@ -1,0 +1,10 @@
+cfg,kind,groups,conv,conv_w,uniq
+EkkoFlex|boundary,all exits,1973.4,0.836,0.753,1.196
+EkkoFlex|boundary,boundary exits (non-final),265.6,0.911,0.875,1.254
+EkkoFlex|boundary,final delivery,1795.8,0.917,0.878,1.083
+EkkoFlex|no-boundary,all exits,2148.6,0.431,0.408,2.833
+EkkoFlex|no-boundary,boundary exits (non-final),1124.0,0.092,0.059,3.745
+EkkoFlex|no-boundary,final delivery,1390.8,0.922,0.921,1.078
+Ekko|boundary,all exits,1972.0,0.807,0.743,1.213
+Ekko|boundary,boundary exits (non-final),246.2,0.923,0.906,1.157
+Ekko|boundary,final delivery,1820.4,0.897,0.87,1.103
